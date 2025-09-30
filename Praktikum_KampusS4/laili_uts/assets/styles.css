@@ -1,0 +1,55 @@
+
+.animated {
+    animation-duration: 1s;
+    animation-fill-mode: both;
+  }
+  .fadeIn { animation-name: fadeIn; }
+  .fadeInDown { animation-name: fadeInDown; }
+  .fadeInLeft { animation-name: fadeInLeft; }
+  .fadeInRight { animation-name: fadeInRight; }
+  .fadeInUp { animation-name: fadeInUp; }
+  
+  @keyframes fadeIn { from {opacity: 0;} to {opacity: 1;} }
+  @keyframes fadeInDown { from {opacity: 0; transform: translateY(-20px);} to {opacity: 1; transform: translateY(0);} }
+  @keyframes fadeInLeft { from {opacity: 0; transform: translateX(-20px);} to {opacity: 1; transform: translateX(0);} }
+  @keyframes fadeInRight { from {opacity: 0; transform: translateX(20px);} to {opacity: 1; transform: translateX(0);} }
+  @keyframes fadeInUp { from {opacity: 0; transform: translateY(20px);} to {opacity: 1; transform: translateY(0);} }
+  
+  .bg-beranda {
+     background-image: url('img/jm.jpg'); /* atau 'images/a.jpeg' jika disimpan di folder images */
+    background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      font-family: 'Poppins', sans-serif;
+    } 
+/*
+  body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+  }
+  
+  body.dark-mode .bg-light {
+    background-color: #1e1e1e !important;
+  }
+  body.dark-mode .navbar {
+    background-color: #333 !important;
+  }
+  body.dark-mode .card {
+    background-color: #2c2c2c;
+    border-color: #444;
+  }
+  .transition {
+    transition: background-color 0.5s, color 0.5s;
+  }
+  #toggleDark {
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    font-size: 1.5rem;
+  }
+  */
+
+  /* body.dark-mode .card, body.dark-mode .navbar, body.dark-mode footer {
+    background-color: #333 !important;
+  } */
